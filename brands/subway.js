@@ -1,5 +1,6 @@
 // SUBWAY (صب واي) — QR menü konsepti (v2). Gerçek zincir, resmi bağlantı yok.
-// Ürün adı, açıklama ve fiyat kaynağı: Ninja teslimat menüsü (Aralık 2026). Uydurma fiyat yok; adres ve puan bilinmediği için yazılmadı.
+// Ürün adı, açıklama ve fiyat kaynağı: Ninja teslimat menüsü (Aralık 2026). Uydurma fiyat yok.
+// Telefon, adres, saat ve puan: Google Maps (26.12.2026), Riyad'da en çok yorumu olan şube.
 // Logo, renk ve font: brands/subway/site/ (markanın kendi sitesinden doğrulandı). Ürün görselleri: Google Flow, referans markanın kendi ürün fotoğrafları.
 // Düzen: sq/ = 600 px, sq/t/ = 320 px, hepsi aynı zemin + daire. QR menü: qr.html?b=subway (sadece Arapça)
 // Ürün: [ad, fiyat, null, görsel, açıklama, kalori]
@@ -12,7 +13,7 @@ window.BRAND = {
   currency: { ar: "ر.س", symbol: "sar", decimals: 2 },
   colors: {"bg": "#f5f8ee", "fg": "#1d1d1b", "ink": "#1d1d1b", "muted": "#6b625a", "accent": "#008938", "accent2": "#f1f5e4", "line": "rgba(29,29,27,.1)"},
   fonts: {},
-  contact: {},
+  contact: {"phone": "+966 53 920 8308", "address": {"ar": "7610 شارع الأمير مقرن، النزهة، الرياض 12472"}, "mapsUrl": "https://maps.google.com/?cid=7457323910265123181", "rating": {"score": "4.0", "count": 1914}, "hours": {"ar": [["كل الأيام", "24 ساعة"]]}},
   menu: {
     "c0": [
       ["ذي غريت سيزر", 26, null, "caesar.webp", {"ar": "شرائح الدجاج، شرائح الجبنة الأمريكية، الطماطم المجفّفة، بصل مقرمش، أوراق الجرجير، الفلفل الأخضر، صلصة سيزر"}],
@@ -48,13 +49,13 @@ window.BRAND = {
     ]
   },
   qr: {
-    theme: "clean", defaultView: "list", hideCount: true,
+    theme: "clean", feedback: {}, defaultView: "list", hideCount: true,
     imgDir: "sq/", thumbDir: "sq/t/",
     cover: "cover-qr.webp", coverRatio: "1/1",
     logo: "site/logo.svg",
     title: {"ar": "صب واي"},
     subtitle: {"ar": "الصب على كيفك"},
-    note: {"ar": "الأسعار كما ظهرت في تطبيق نينجا للتوصيل، ديسمبر 2026، وقد تختلف في الفروع. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
+    note: {"ar": "الأسعار كما ظهرت في تطبيق نينجا للتوصيل، ديسمبر 2026، وقد تختلف في الفروع. · العنوان والتقييم من خرائط Google لأحد فروع الرياض. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
     cats: [
       {"ar": "سلسلة صب واي", "from": ["c0"], "icon": "caesar.webp"},
       {"ar": "الصب على كيفك", "from": ["c1"], "icon": "steak.webp"},
